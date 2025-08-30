@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">AndroidAlgebra</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    <string name = "text_array" >Calcular matriz</string>
+    <string name = "text_welcome">Bienvenido</string>
+    <string name = "text_Gauss">Solución matrices (método Gauss-Jordan)</string>
+    <string name = "text_inverse">Inversa de una matriz</string>
+
+</resources>
